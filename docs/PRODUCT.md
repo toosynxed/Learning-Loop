@@ -13,6 +13,7 @@ Initial release target: a **small subset of schools** (pilot), with the goal of 
 | Document | Contents |
 |---|---|
 | [DECISIONS.md](./DECISIONS.md) | Critical pre-build decisions (platform, sessions, content, personalisation intent) |
+| [DECISION_CATALOGUE.md](./DECISION_CATALOGUE.md) | What the hybrid engine decides in v1 (selection, safety, session runtime) |
 | [AUTH_AND_ONBOARDING.md](./AUTH_AND_ONBOARDING.md) | School request → allocation → Stripe invoice → teacher/student OTP onboarding; subscriptions & access tickets |
 | [CLASS_MANAGEMENT.md](./CLASS_MANAGEMENT.md) | Classes, class codes, roster invites, teacher metrics |
 | [FIREBASE_DATA_MODEL.md](./FIREBASE_DATA_MODEL.md) | Firebase Auth/Firestore/Functions/Stripe architecture and data flows |

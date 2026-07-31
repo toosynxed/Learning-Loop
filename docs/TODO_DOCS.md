@@ -6,11 +6,12 @@ Cursor also tracks these as session todos. Check items off here as specs are wri
 
 ## Product / learning engine
 
-- [ ] Decision catalogue — what the hybrid engine chooses next (format, difficulty, topic mix, time fit, scaffolding, etc.)
-- [ ] v1 question format catalogue + required metadata tags per question
-- [ ] Student learning-profile onboarding fields (who fills them; how they seed priors)
-- [ ] Teacher content-tagging UX (daily tags, change anytime, hierarchy selection)
-- [ ] Session engine details (duration config, no-pause, no visible timer, time-remaining adaptation, completion)
+- [x] Decision catalogue — [DECISION_CATALOGUE.md](./DECISION_CATALOGUE.md)
+- [x] Agent research prompt for peer-reviewed learning science — [research/AGENT_RESEARCH_PROMPT.md](./research/AGENT_RESEARCH_PROMPT.md)
+- [x] v1 question format catalogue + required metadata tags — [QUESTION_FORMATS_AND_METADATA.md](./QUESTION_FORMATS_AND_METADATA.md) (affinity vocabulary / auto-tag heuristics still open)
+- [x] Student learning-profile onboarding — [STUDENT_ONBOARDING.md](./STUDENT_ONBOARDING.md) (calibration quiz; item bank pending research)
+- [x] Teacher content-tagging UX — [TEACHER_CONTENT_TAGGING.md](./TEACHER_CONTENT_TAGGING.md)
+- [x] Session engine details — covered in [DECISION_CATALOGUE.md](./DECISION_CATALOGUE.md) §§2–3 (refine later if needed)
 - [ ] Generated-question save / review / promote workflow
 
 ## Systems & operations
@@ -32,11 +33,13 @@ Cursor also tracks these as session todos. Check items off here as specs are wri
 
 ## Suggested prompt order (when continuing)
 
-1. Decision catalogue + session engine  
-2. Question formats + metadata + teacher tagging  
-3. Student onboarding profile fields  
+1. ~~Decision catalogue + session engine~~ → [DECISION_CATALOGUE.md](./DECISION_CATALOGUE.md)  
+2. ~~Question formats + metadata + teacher tagging~~ → [QUESTION_FORMATS_AND_METADATA.md](./QUESTION_FORMATS_AND_METADATA.md), [TEACHER_CONTENT_TAGGING.md](./TEACHER_CONTENT_TAGGING.md)  
+3. ~~Student onboarding profile fields~~ → [STUDENT_ONBOARDING.md](./STUDENT_ONBOARDING.md)  
 4. Classroom ops + progress/leaderboards  
 5. Admin + email/notifications + account lifecycle  
 6. Compliance (especially student emails)  
 7. Commercial / ops  
 8. Firebase data model update  
+9. Generated-question review workflow (detail)  
+10. Run learning-science research agent (incl. calibration quiz design)  
